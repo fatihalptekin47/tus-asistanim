@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+Pillow
+PyMuPDF
+streamlit-cropper
+streamlit-calendar
+SQLAlchemy
+psycopg2-binary
